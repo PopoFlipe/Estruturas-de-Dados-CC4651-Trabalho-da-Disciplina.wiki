@@ -1,5 +1,7 @@
 Welcome to the Estruturas-de-Dados-CC4651-Trabalho-da-Disciplina wiki!
 
+Aplicação feita como projeto para a disciplina de Estruturas de Dados na universidade FEI.
+
 Descrição da Aplicação
 A aplicação trata-se de uma agenda de compromissos. Essa agenda deverá
 armazenar os compromissos diários, inclusive os horários reservados para
