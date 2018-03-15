@@ -7,4 +7,5 @@ A aplicação trata-se de uma agenda de compromissos. Essa agenda deverá
 armazenar os compromissos diários, inclusive os horários reservados para
 cada um.
 Neste programa, você deverá proporcionar a inclusão, remoção e busca
-de compromissos e usar, no mı́nimo, 2 estruturas a serem escolhidos pelo grupo ainda.
+de compromissos e usaremos as estruturas LDE (Lista Dinâmica Sequencial) e LDDE (Lista Diâmica Duplamente Encadeada).
+
